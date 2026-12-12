@@ -1,0 +1,6 @@
+{
+  "name": "CHAOS FAMILY — Discord Bot",
+  "description": "24/7 Discord nickname management bot for SAHP with /scan, /save, /change, and /oldname slash commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
